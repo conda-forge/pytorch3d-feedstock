@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   version: "0.7.9"
-  build_number: 9
+  build_number: 10
   torch_proc_type: ${{ "cpu" if cuda_compiler_version == "None" else "cuda" }}
   build_prefix: ${{ "cpu_" if cuda_compiler_version == "None" else "cuda" ~ (cuda_compiler_version | replace(".", "")) }}
 
